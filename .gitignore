@@ -20,6 +20,9 @@
 .env.production.local
 /src/backendsecrets/.env
 /backend/backendsecrets/.env
+**/*.env
+**/.env.*
+!**/.env.example
 
 npm-debug.log*
 yarn-debug.log*
